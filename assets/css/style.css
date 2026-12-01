@@ -343,44 +343,6 @@ a:hover { color: var(--brand-700); }
   }
 }
 
-.pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 22px;
-  padding: 8px 15px;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  box-shadow: var(--shadow-sm);
-  color: var(--brand-700);
-  font-size: .8rem;
-  font-weight: 600;
-  letter-spacing: .02em;
-}
-.pill .dot {
-  width: 8px; height: 8px;
-  border-radius: 50%;
-  background: #1fb56a;
-  box-shadow: 0 0 0 4px rgba(31, 181, 106, .16);
-  animation: status-blink 1.4s ease-in-out infinite;
-}
-@keyframes status-blink {
-  0%, 100% {
-    opacity: 1;
-    transform: scale(1);
-    box-shadow: 0 0 0 4px rgba(31, 181, 106, .28);
-  }
-  50% {
-    opacity: .18;
-    transform: scale(.82);
-    box-shadow: 0 0 0 9px rgba(31, 181, 106, 0);
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .pill .dot { animation: none; }
-}
-
 .hero h1 { max-width: 15ch; }
 .hl {
   background: linear-gradient(transparent 62%, var(--sky-200) 62%);
@@ -1696,7 +1658,6 @@ html[data-theme="dark"] .hero::before {
     linear-gradient(rgba(255, 255, 255, .05) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, .05) 1px, transparent 1px);
 }
-html[data-theme="dark"] .pill { background: #101d39; border-color: var(--line); }
 html[data-theme="dark"] .rating-value,
 html[data-theme="dark"] .hours-card strong { color: var(--ink); }
 
