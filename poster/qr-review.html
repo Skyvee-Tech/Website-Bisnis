@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1000">
+<title>Skyvee Tech — QR Review</title>
+<style>
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("../assets/fonts/plus-jakarta-sans-latin.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: block;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1000px; height: 1022px; overflow: hidden; background: #fff; }
+body {
+  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  color: #202124;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+.card {
+  position: relative;
+  width: 1000px;
+  height: 1022px;
+  overflow: hidden;
+  border-radius: 72px;
+  background: conic-gradient(from 0deg,
+    #ea4335 0 25%,
+    #fbbc05 25% 50%,
+    #34a853 50% 75%,
+    #4285f4 75% 100%);
+}
+.panel {
+  position: absolute;
+  left: 81px;
+  right: 81px;
+  top: 184px;
+  bottom: 82px;
+  background: #fff;
+  border-radius: 48px 48px 64px 64px;
+}
+.tab {
+  position: absolute;
+  left: 306px;
+  top: 940px;
+  width: 388px;
+  height: 52px;
+  background: #fff;
+  border-radius: 0 0 26px 26px;
+}
+.badge {
+  position: absolute;
+  left: 382px;
+  top: 46px;
+  width: 236px;
+  height: 236px;
+  border-radius: 50%;
+  background: #fff;
+}
+.google-g {
+  position: absolute;
+  left: 400px;
+  top: 56px;
+  width: 200px;
+  height: 200px;
+}
+
+.bantu {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 290px;
+  text-align: center;
+  font-size: 42px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #202124;
+}
+.headline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 342px;
+  text-align: center;
+  font-size: 80px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  color: #202124;
+}
+.stars {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 466px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+.stars svg { width: 38px; height: 38px; display: block; }
+
+.nfc-art {
+  position: absolute;
+  left: 150px;
+  top: 498px;
+  width: 300px;
+  height: 240px;
+}
+
+.qr-frame {
+  position: absolute;
+  left: 585px;
+  top: 524px;
+  width: 230px;
+  height: 230px;
+  color: #9cba97;
+}
+.qr-frame .brk {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.divider-top,
+.divider-bottom {
+  position: absolute;
+  left: 499px;
+  width: 2px;
+  background: #3c4043;
+}
+.divider-top { top: 525px; height: 82px; }
+.divider-bottom { top: 654px; height: 60px; }
+
+.atau {
+  position: absolute;
+  left: 440px;
+  top: 610px;
+  width: 120px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 34px;
+  color: #202124;
+}
+
+.choice {
+  position: absolute;
+  top: 758px;
+  width: 300px;
+  text-align: center;
+}
+.choice--nfc { left: 150px; }
+.choice--qr { left: 550px; }
+.choice h3 {
+  display: inline-block;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: .5px;
+  color: #202124;
+  padding-bottom: 7px;
+  border-bottom: 2px solid #a9c3a2;
+}
+.choice p {
+  margin-top: 18px;
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: #303134;
+}
+
+.powered {
+  position: absolute;
+  left: 300px;
+  top: 928px;
+  width: 400px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+}
+.powered .by {
+  font-size: 21px;
+  font-weight: 500;
+  color: #3c4043;
+}
+.powered .mark { width: 33px; height: 33px; display: block; }
+.powered .name {
+  font-size: 23px;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: -.2px;
+}
+.powered .tld {
+  margin-left: -9px;
+  font-size: 23px;
+  font-weight: 500;
+  color: #9aa0a6;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="panel"></div>
+  <div class="tab"></div>
+
+  <div class="badge"></div>
+  <svg class="google-g" viewBox="0 0 48 48" aria-label="Google">
+    <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+    <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+    <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+    <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+  </svg>
+
+  <p class="bantu">Bantu kami dengan</p>
+  <p class="headline">Google Review</p>
+
+  <div class="stars" aria-label="5 bintang">
+    <svg viewBox="0 0 24 24"><path fill="#F2B01E" d="M12 2.6l2.75 5.94 6.5.85-4.8 4.55 1.25 6.46L12 17.3l-5.7 3.1 1.25-6.46-4.8-4.55 6.5-.85L12 2.6z"/></svg>
+    <svg viewBox="0 0 24 24"><path fill="#F2B01E" d="M12 2.6l2.75 5.94 6.5.85-4.8 4.55 1.25 6.46L12 17.3l-5.7 3.1 1.25-6.46-4.8-4.55 6.5-.85L12 2.6z"/></svg>
+    <svg viewBox="0 0 24 24"><path fill="#F2B01E" d="M12 2.6l2.75 5.94 6.5.85-4.8 4.55 1.25 6.46L12 17.3l-5.7 3.1 1.25-6.46-4.8-4.55 6.5-.85L12 2.6z"/></svg>
+    <svg viewBox="0 0 24 24"><path fill="#F2B01E" d="M12 2.6l2.75 5.94 6.5.85-4.8 4.55 1.25 6.46L12 17.3l-5.7 3.1 1.25-6.46-4.8-4.55 6.5-.85L12 2.6z"/></svg>
+    <svg viewBox="0 0 24 24"><path fill="#F2B01E" d="M12 2.6l2.75 5.94 6.5.85-4.8 4.55 1.25 6.46L12 17.3l-5.7 3.1 1.25-6.46-4.8-4.55 6.5-.85L12 2.6z"/></svg>
+  </div>
+
+  <svg class="nfc-art" viewBox="0 0 300 240" aria-hidden="true">
+    <g fill="none" stroke="#7FB878" stroke-linecap="round">
+      <path d="M204 107a25 25 0 0 1 0 38" stroke-width="8"/>
+      <path d="M218 92a45 45 0 0 1 0 68" stroke-width="7.5"/>
+      <path d="M231 75a67 67 0 0 1 0 102" stroke-width="7"/>
+      <path d="M246 58a89 89 0 0 1 0 136" stroke-width="6.5"/>
+    </g>
+    <g transform="rotate(13 162 120)">
+      <path d="M200 90h9a7 7 0 0 1 0 14h-9" fill="#fff" stroke="#2B2B2B" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M200 116h9a7 7 0 0 1 0 14h-9" fill="#fff" stroke="#2B2B2B" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M200 142h9a7 7 0 0 1 0 14h-9" fill="#fff" stroke="#2B2B2B" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M48 226C62 202 78 187 94 179c9-4 17-9 23-6" fill="none" stroke="#2B2B2B" stroke-width="5" stroke-linecap="round"/>
+      <path d="M124 202c-9 6-19 13-27 21-6 6-11 12-15 18" fill="none" stroke="#2B2B2B" stroke-width="5" stroke-linecap="round"/>
+      <path d="M66 218c7 2 13 6 18 10" fill="none" stroke="#2B2B2B" stroke-width="4" stroke-linecap="round"/>
+      <rect x="123" y="40" width="78" height="160" rx="15" fill="#fff" stroke="#2B2B2B" stroke-width="5"/>
+      <rect x="152" y="48" width="20" height="5" rx="2.5" fill="#2B2B2B"/>
+      <path d="M162 102c4 3 8 4 12 5 0 10-3 18-12 24-9-6-12-14-12-24 4-1 8-2 12-5z" fill="#7FB878"/>
+      <path d="M156 116l4 4 8-8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M118 177c-4-15-5-30-2-42 3-11 10-16 15-11 5 5 4 16 0 28-4 11-8 21-11 28z" fill="#fff" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+  </svg>
+
+  <svg class="qr-frame" viewBox="0 0 230 230" aria-label="QR code Google Review">
+    <path class="brk" d="M6 46V22Q6 6 22 6h28"/>
+    <path class="brk" d="M180 6h28q16 0 16 16v28"/>
+    <path class="brk" d="M224 184v28q0 16-16 16h-28"/>
+    <path class="brk" d="M50 224H22q-16 0-16-16v-28"/>
+    <image href="qr-review.svg" x="16" y="16" width="198" height="198"/>
+  </svg>
+
+  <div class="divider-top"></div>
+  <div class="divider-bottom"></div>
+  <p class="atau">atau</p>
+
+  <section class="choice choice--nfc">
+    <h3>TAP NFC</h3>
+    <p>Tempelkan HP<br>di area ini</p>
+  </section>
+
+  <section class="choice choice--qr">
+    <h3>SCAN QR</h3>
+    <p>Pindai dengan<br>kamera HP</p>
+  </section>
+
+  <div class="powered">
+    <span class="by">Powered by</span>
+    <img class="mark" src="../assets/favicon.svg" alt="Skyvee" width="33" height="33">
+    <span class="name">skyvee</span>
+    <span class="tld">.co</span>
+  </div>
+</div>
+</body>
+</html>

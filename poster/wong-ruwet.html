@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, initial-scale=1">
+<title>Skyvee Tech — Tidak Melayani Wong Ruwet</title>
+<style>
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("../assets/fonts/plus-jakarta-sans-latin.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: block;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0b1229; }
+body {
+  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  color: #eaf1ff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+.poster {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding: 180px 84px 280px;
+  background:
+    radial-gradient(900px 650px at 82% 8%, rgba(74, 168, 221, .22), transparent 65%),
+    radial-gradient(800px 600px at 8% 92%, rgba(130, 202, 240, .12), transparent 68%),
+    linear-gradient(165deg, #0b1229 0%, #111c40 52%, #0b1229 100%);
+}
+.grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, .045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, .045) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(700px 700px at 22% 18%, #000 0%, transparent 78%);
+  -webkit-mask-image: radial-gradient(700px 700px at 22% 18%, #000 0%, transparent 78%);
+  pointer-events: none;
+}
+.glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(20px);
+  pointer-events: none;
+}
+.glow-a {
+  width: 420px; height: 420px;
+  right: -150px; top: 230px;
+  background: radial-gradient(circle, rgba(130, 202, 240, .30), transparent 68%);
+}
+.glow-b {
+  width: 360px; height: 360px;
+  left: -160px; bottom: 230px;
+  background: radial-gradient(circle, rgba(74, 168, 221, .18), transparent 68%);
+}
+.ring {
+  position: absolute;
+  width: 680px; height: 680px;
+  right: -230px; top: 260px;
+  border: 1px solid rgba(130, 202, 240, .16);
+  border-radius: 50%;
+}
+.ring::after {
+  content: "";
+  position: absolute;
+  inset: 52px;
+  border: 1px solid rgba(130, 202, 240, .10);
+  border-radius: 50%;
+}
+.top {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand { display: flex; align-items: center; gap: 20px; }
+.brand img { width: 96px; height: auto; display: block; }
+.brand-name {
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: .055em;
+  line-height: 1.05;
+  color: #f5f9ff;
+}
+.brand-tag {
+  margin-top: 7px;
+  color: #8fb4d6;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.content {
+  position: relative;
+  z-index: 2;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.kicker {
+  margin: 0 0 24px;
+  color: #82caf0;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+.title {
+  margin: 0;
+  display: grid;
+  gap: 2px;
+  font-weight: 800;
+  font-size: 150px;
+  line-height: .9;
+  letter-spacing: -.045em;
+  color: #f5f9ff;
+}
+.title .amber {
+  color: #ffd28a;
+  text-shadow: 0 0 50px rgba(245, 193, 110, .22);
+}
+.sub {
+  margin: 36px 0 0;
+  max-width: 760px;
+  color: #a9bed8;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1.45;
+}
+.note {
+  margin-top: 34px;
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 10px;
+  padding: 12px 18px;
+  border: 1px solid rgba(31, 181, 106, .38);
+  border-radius: 999px;
+  background: rgba(18, 128, 74, .12);
+  color: #baf5d1;
+  font-size: 22px;
+  font-weight: 600;
+}
+.note .dot {
+  width: 9px; height: 9px;
+  border-radius: 50%;
+  background: #1fb56a;
+  box-shadow: 0 0 0 4px rgba(31, 181, 106, .15);
+}
+.footer {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, .12);
+  color: #7e97ba;
+  font-size: 19px;
+  font-weight: 500;
+}
+.footer strong { color: #cfe0f4; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="poster">
+  <div class="grid"></div>
+  <div class="glow glow-a"></div>
+  <div class="glow glow-b"></div>
+  <div class="ring"></div>
+
+  <header class="top">
+    <div class="brand">
+      <img src="../assets/img/logo-mark-dark.webp" alt="Skyvee Tech" width="277" height="240">
+      <div>
+        <div class="brand-name">SKYVEE TECH</div>
+        <div class="brand-tag">Service · Jual Beli · Sparepart</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="content">
+    <p class="kicker">Catatan layanan</p>
+    <h1 class="title">
+      <span>TIDAK</span>
+      <span>MELAYANI</span>
+      <span class="amber">WONG RUWET</span>
+    </h1>
+    <p class="sub">Kami senang membantu siapa pun yang sopan dan jelas. Kalau maunya ruwet, silakan cari tempat lain.</p>
+    <div class="note"><span class="dot"></span> Layanan cepat · Harga jelas · Tanpa drama</div>
+  </main>
+
+  <footer class="footer">
+    <span><strong>skyveetech.my.id</strong></span>
+    <span>Kajen · Pekalongan</span>
+  </footer>
+</div>
+</body>
+</html>
