@@ -285,8 +285,6 @@ a:hover { color: var(--brand-700); }
 }
 .nav-toggle .icon { width: 22px; height: 22px; }
 
-.header-cta { white-space: nowrap; }
-
 /* ---------- Hero ---------- */
 
 .hero {
@@ -1230,7 +1228,6 @@ a:hover { color: var(--brand-700); }
   .brand img { height: 40px; }
   .brand-text small { display: none; }
   .header-inner { gap: 14px; min-height: 68px; }
-  .header-cta { display: none; }
 
   h1 { font-size: clamp(2rem, 8.6vw, 2.7rem); }
   .lede { font-size: 1rem; }
